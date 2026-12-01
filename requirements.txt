@@ -27,3 +27,5 @@ opencv-python
 beautifulsoup4
 py-yt-search
 psutil
+six
+heroku3
